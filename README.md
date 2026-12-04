@@ -1,47 +1,50 @@
-## 🍀🌱🌿 **Full-Stack Developer** | **Security Engineer** 🌿🌱🍀
+<img src="header.png" width="840" alt="A rocky ridge with firs below a snow mountain, drawn in dots">
 
-These are some of the tools and frameworks Im faimiliar with and have used on projects past and present.
+## Security & Operations Architect
 
-### Frontend
-[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,angular,reactivex,remix,vite,tailwind)](https://skillicons.dev)
+Much of that work is software engineering: I build web applications from the database to the deploy, then secure them and keep them running. I write about security, code and the forest at [Spriggan](https://jaidenamari.github.io).
 
-### Backend
-[![My Skills](https://skillicons.dev/icons?i=nodejs,express,python,flask,linux,bash,c,lua)](https://skillicons.dev)
+#### What I build with
 
-### Cybersecurity Toolkit
-[![My Skills](https://skillicons.dev/icons?i=kali,raspberrypi)](https://skillicons.dev)
-![VMware](https://img.shields.io/badge/VMware-607078?logo=vmware&logoColor=white&style=flat)
-![IDA Pro](https://img.shields.io/badge/IDA_Pro-000000?style=flat&logo=hex-rays&logoColor=white)
-![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat&logo=netgate&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-258FFA?style=flat&logo=metasploit&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-FFFFFF?style=flat&logo=nmap&logoColor=black)
+<p>
+<img src="marks/typescript.svg" width="72" height="72" alt="TypeScript" title="TypeScript">
+<img src="marks/nodedotjs.svg" width="72" height="72" alt="Node.js" title="Node.js">
+<img src="marks/react.svg" width="72" height="72" alt="React" title="React">
+<img src="marks/angular.svg" width="72" height="72" alt="Angular" title="Angular">
+<img src="marks/python.svg" width="72" height="72" alt="Python" title="Python">
+<img src="marks/rust.svg" width="72" height="72" alt="Rust" title="Rust">
+</p>
 
-### Security Frameworks
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT&CK-000000?style=flat&logo=mitre&logoColor=white)
-![NIST](https://img.shields.io/badge/NIST-000000?style=flat&logo=nist&logoColor=white)
-![GDPR](https://img.shields.io/badge/GDPR-000000?style=flat&logo=gdpr&logoColor=white)
+#### What it runs on
 
-### Databases
-[![My Skills](https://skillicons.dev/icons?i=postgres,sqlite,mysql)](https://skillicons.dev)
+<p>
+<img src="marks/postgresql.svg" width="72" height="72" alt="PostgreSQL" title="PostgreSQL">
+<img src="marks/docker.svg" width="72" height="72" alt="Docker" title="Docker">
+<img src="marks/githubactions.svg" width="72" height="72" alt="GitHub Actions" title="GitHub Actions">
+<img src="marks/aws.svg" width="72" height="72" alt="AWS" title="AWS">
+<img src="marks/cloudflare.svg" width="72" height="72" alt="Cloudflare" title="Cloudflare">
+</p>
 
-### ORMs
-[![My Skills](https://skillicons.dev/icons?i=prisma)](https://skillicons.dev)
-![TypeORM](https://img.shields.io/badge/TypeORM-FE0909?style=for-the-badge&logo=typeorm&logoColor=white)
-![MikroORM](https://img.shields.io/badge/MikroORM-000000?style=for-the-badge)
+#### Where I do security work
 
-### DevOps & Cloud
-[![My Skills](https://skillicons.dev/icons?i=docker,aws,cloudflare,github,git,npm)](https://skillicons.dev)
+<p>
+<img src="marks/linux.svg" width="72" height="72" alt="Linux" title="Linux">
+<img src="marks/kalilinux.svg" width="72" height="72" alt="Kali Linux" title="Kali Linux">
+<img src="marks/wireshark.svg" width="72" height="72" alt="Wireshark" title="Wireshark">
+<img src="marks/ghidra.svg" width="72" height="72" alt="Ghidra" title="Ghidra">
+</p>
 
-### Security Tools
-![ELK Stack](https://img.shields.io/badge/ELK_Stack-005571?style=flat&logo=elasticstack&logoColor=white)
-![Suricata](https://img.shields.io/badge/Suricata-FFFFFF?style=flat&logo=suricata&logoColor=black)
-![Ghidra](https://img.shields.io/badge/Ghidra-000000?style=flat&logo=ghidra&logoColor=white)
-![Immunity Debugger](https://img.shields.io/badge/Immunity_Debugger-000000?style=flat&logo=immunity&logoColor=white)
-![Remnux](https://img.shields.io/badge/Remnux-000000?style=flat&logo=remnux&logoColor=white)
+#### Here
 
-### Documentation
-[![My Skills](https://skillicons.dev/icons?i=latex,obsidian)](https://skillicons.dev)
+- [mikro-multi-tenant](https://github.com/jaidenamari/mikro-multi-tenant): many tenants in one database with MikroORM and PostgreSQL, shown as a small farm app
+- [artifact-container-deployment](https://github.com/jaidenamari/artifact-container-deployment): build a container once and deploy that same one everywhere, with GitHub Actions
+- [jaidenamari.github.io](https://github.com/jaidenamari/jaidenamari.github.io): the source of Spriggan, a forest drawn in dots, with no framework under it
+- [motes](https://github.com/jaidenamari/motes): pictures drawn in dots by code; the marks on this page are made with it
 
+#### Elsewhere
 
-![Header](./header.jpg)
+<p>
+<a href="https://jaidenamari.github.io"><img src="marks/site.svg" width="72" height="72" alt="Spriggan, the site" title="Spriggan, the site"></a>
+<a href="https://bsky.app/profile/imspriggan.bsky.social"><img src="marks/bluesky.svg" width="72" height="72" alt="Bluesky" title="Bluesky"></a>
+<a href="https://youtube.com/@oxspriggan"><img src="marks/youtube.svg" width="72" height="72" alt="YouTube" title="YouTube"></a>
+</p>
