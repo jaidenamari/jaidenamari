@@ -45,6 +45,6 @@ Much of that work is software engineering: I build web applications from the dat
 
 <p>
 <a href="https://jaidenamari.github.io"><img src="marks/site.svg" width="72" height="72" alt="Spriggan, the site" title="Spriggan, the site"></a>
-<a href="https://bsky.app/profile/imspriggan.bsky.social"><img src="marks/bluesky.svg" width="72" height="72" alt="Bluesky" title="Bluesky"></a>
+<a href="https://bsky.app/profile/spriggansecurity.com"><img src="marks/bluesky.svg" width="72" height="72" alt="Bluesky" title="Bluesky"></a>
 <a href="https://youtube.com/@oxspriggan"><img src="marks/youtube.svg" width="72" height="72" alt="YouTube" title="YouTube"></a>
 </p>
